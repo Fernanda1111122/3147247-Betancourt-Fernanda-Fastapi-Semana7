@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy[asyncio]
+psycopg2-binary
+redis
+aioredis
+slowapi
+prometheus-client
+pytest
+pytest-asyncio
+httpx
+python-dotenv
+aiosqlite
